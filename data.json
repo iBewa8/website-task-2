@@ -1,0 +1,27 @@
+[
+    {
+        "name": "BUDUR",
+        "age": 22,
+        "status": 0
+    },
+    {
+        "name": "sare",
+        "age": 32,
+        "status": 0
+    },
+    {
+        "name": "kholod",
+        "age": 27,
+        "status": 0
+    },
+    {
+        "name": "fahed",
+        "age": 25,
+        "status": 0
+    },
+    {
+        "name": "samhe",
+        "age": 43,
+        "status": 0
+    }
+]
